@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.tedde1000.fieldatlas",
+    "sha256_cert_fingerprints": ["8F:01:FF:9B:45:67:E5:DA:10:DA:36:8E:26:D3:60:12:41:73:0A:90:FE:FF:4E:41:CD:A7:E3:DE:CB:E2:79:30"]
+  }
+}]
