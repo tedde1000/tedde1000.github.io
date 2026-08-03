@@ -5,4 +5,11 @@
     "package_name": "io.github.tedde1000.fieldatlas",
     "sha256_cert_fingerprints": ["8F:01:FF:9B:45:67:E5:DA:10:DA:36:8E:26:D3:60:12:41:73:0A:90:FE:FF:4E:41:CD:A7:E3:DE:CB:E2:79:30"]
   }
+}, {
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.tedde1000.fieldatlas2",
+    "sha256_cert_fingerprints": ["9B:08:D9:0B:96:85:07:95:42:42:D6:25:D7:57:79:9E:27:52:60:1C:F5:EF:22:B7:7A:4B:35:86:D4:47:22:CE"]
+  }
 }]
